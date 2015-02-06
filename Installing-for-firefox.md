@@ -18,7 +18,7 @@
 <center>
 <img src='firefox_3.png' class='drop-shadow'>
 </center>
-1. Click on the **Get Certificate** button.
+1. Click on the **Get Certificate** button (Make sure that the shotgun desktop is running for this operation to work).
 <center>
 <img src='firefox_4.png' class='drop-shadow'>
 </center>
