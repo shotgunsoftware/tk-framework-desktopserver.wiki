@@ -6,4 +6,5 @@ Since the desktopserver framework creates a secure websocket server, it is neces
 certificate in their browser in order to be able to connect from Shotgun to the server.
 
 [[Generating a Certificate]]
+
 [[Installing a Certificate]]
