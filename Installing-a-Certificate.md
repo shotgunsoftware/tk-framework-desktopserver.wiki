@@ -1,9 +1,9 @@
-# A. Certificate Installation Instructions
+# Certificate Installation Instructions
 
 ## Installing for chrome
-    * [[Mac|Installing for chrome mac|Installing for keychain]]
-    * [[Windows|Installing for chrome windows]]
-    * [[Linux|Installing for chrome linux]]
+* [[Mac|Installing for keychain]]
+* [[Windows|Installing for chrome windows]]
+* [[Linux|Installing for chrome linux]]
 
 ## [[Installing for Firefox]]
 

@@ -1,4 +1,4 @@
-# A. Add a Certificate to Keychain Access
+# Add a Certificate to Keychain Access
 *Note: You only need to do this once for all browsers that needs a certificate added to Keychain Access.*
 
 1. In **Launchpad** open **Keychain Access**
