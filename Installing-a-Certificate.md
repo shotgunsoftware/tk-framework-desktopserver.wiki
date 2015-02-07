@@ -1,9 +1,12 @@
 # A. Certificate Installation Instructions
 
-[[Installing for firefox]]
+## Installing for chrome
+    * [[Mac|Installing for chrome mac|Installing for keychain]]
+    * [[Windows|Installing for chrome windows]]
+    * [[Linux|Installing for chrome linux]]
 
-[[Installing for chrome]]
+## [[Installing for Firefox]]
 
-[[Installing for safari]]
+## [[Installing for Safari|Installing for keychain]]
 
-[[Installing for internet explorer]]
+## [[Installing for Internet Explorer]]
