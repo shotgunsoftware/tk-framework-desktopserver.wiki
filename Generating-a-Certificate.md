@@ -13,6 +13,8 @@ openssl x509 -in server.crt -out server.pem
 
 This should create 4 files named [server.crt, server.csr, server.key, server.pem]
 
+Note: The certificate file names must be *server*.
+
 ## C. Add the certificate
 It is necessary to add the certificate to the shotgun server in order for the server to use it.
 

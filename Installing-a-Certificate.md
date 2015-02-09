@@ -5,8 +5,10 @@
 * [[Windows|Installing for chrome windows]]
 * [[Linux|Installing for chrome linux]]
 
-## [[Installing for Firefox]]
+## Installing for Firefox
+* [[Mac|Installing for firefox]]
 
-## [[Installing for Safari|Installing for keychain]]
+## Installing for Safari
+* [[Mac|Installing for keychain]]
 
 ## [[Installing for Internet Explorer]]
