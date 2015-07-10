@@ -2,7 +2,7 @@
 You need to have OpenSSL installed.
 
 ## B. Generate a certificate
-In a terminal, do the following commmands (you can simply press "return" on any question):
+In a terminal, do the following commmands (you can simply press "return" on most questions, but when asked ```Common Name (e.g. server FQDN or YOUR name)``` you HAVE to type in ```localhost``` or Chrome will reject your certificate ):
 
 ```bash
 openssl genrsa -out server.key 2048
