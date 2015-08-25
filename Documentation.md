@@ -20,7 +20,7 @@ There are two ways to run this server: bundled with Shotgun Desktop or standalon
 
 This framework is bundled with Shotgun Desktop, which can be downloaded [here](https://support.shotgunsoftware.com/entries/95442748#Downloading%20Shotgun%20Desktop).
 When Shotgun Desktop is run it will automatically start up the websocket server.  If you 
-are already running Shotgun Desktop then your setup should be complete.
+are already running Shotgun Desktop then your setup process is complete.
 
 ### Standalone Server
 
