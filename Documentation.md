@@ -43,8 +43,8 @@ custom wrapper. If that is set, the wrapper will be called with the path as its 
 
 ## Certificates
 
-The first time you run the server it will generate the certificate required to run a secure server.
-These certificates are stored local to your machine and are never shared with the public.
+The first time you run the server it will generate the certificate required to establish a secure 
+connection. These certificates are stored local to your machine and are never shared with the public.
 They allow the encrypted connection that websockets requires, which is necessary despite all traffic 
 remaining local (from your browser to the server); Shotgun's websocket traffic is never made available 
 over the Internet.
