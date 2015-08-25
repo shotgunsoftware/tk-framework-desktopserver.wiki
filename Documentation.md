@@ -14,7 +14,7 @@ For these Shotgun features to work, some supported desktop integration must be r
 Shotgun can integrate with your desktop.  The Websocket Server section covers the functionality that
 this framework provides.
 
-There are two ways to run this server: bundled with the Shotgun Desktop or standalone.
+There are two ways to run this server: bundled with Shotgun Desktop or standalone.
 
 ### Shotgun Desktop
 
