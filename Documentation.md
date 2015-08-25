@@ -2,10 +2,10 @@ The desktopserver framework provides the functionality behind Shotgun's local fi
 and Toolkit integration.  It provides a local websocket server that securely listens for
 requests from Shotgun websites for an action that requires desktop access.
 
-For local file linking these requests allow Shotgun to get the paths to files you want to track
-from the web interface and to open those files when you click on them on a Shotgun page.  For Toolkit,
-these requests allow Shotgun to find out what pipeline actions have been registered for a given entity
-and to execute them.
+For local file linking, these requests allow Shotgun access to local file paths from the 
+web interface and the ability to open those files directly from Shotgun pages when requested. 
+For Toolkit, they allow Shotgun to determine what pipeline actions have been registered for a 
+given entity and to execute them.
 
 ## How to get desktop integration running
 
@@ -14,19 +14,19 @@ For these Shotgun features to work, some supported desktop integration must be r
 Shotgun can integrate with your desktop.  The Websocket Server section covers the functionality that
 this framework provides.
 
-There are two ways to run this server, bundled with the Shotgun Desktop or standalone.
+There are two ways to run this server: bundled with the Shotgun Desktop or standalone.
 
 ### Shotgun Desktop
 
-This framework is bundled with the Shotgun desktop, which can be downloaded at
+This framework is bundled with the Shotgun Desktop, which can be downloaded at
 [this web page](https://support.shotgunsoftware.com/entries/95442748#Downloading%20Shotgun%20Desktop).
-When the Desktop is run it will automatically start up the websocket server.  If you are already
-running Shotgun Desktop then your setup should be done.
+When Desktop is run it will automatically start up the websocket server.  If you are already
+running Shotgun Desktop then your setup should be complete.
 
 ### Standalone Server
 
 This framework is written so that the functionality it provides can be run standalone.  To run the
-server you would clone this repo and run:
+server you would clone this repository and run:
 
 ```bash
 python app/app.py
@@ -37,21 +37,21 @@ found [here](https://github.com/shotgunsoftware/tk-framework-desktopserver/blob/
 
 ## Launching via a wrapper
 
-By default the server will use the operating system default to launch a command (the equivalent of
-xdg-open on linux, open on osx, and run on windows). If you wish to provide your own wrapper for
+By default, the server will use the operating-system default to launch a command (the equivalent of
+"xdg-open" on Linux, "open" on OS X, and "run" on Windows). If you wish to provide your own wrapper for
 launching files you can set the **SHOTGUN_PLUGIN_LAUNCHER** environment variable to point to your
-custom wrapper. If that is set, then the wrapper will be called with the path as its only argument.
+custom wrapper. If that is set, the wrapper will be called with the path as its only argument.
 
 ## Certificates
 
-The first time you run the server it will generate the certificate it needs to run a secure server.
-These certificates are stored local to your machine and are never shared with the world at large.
-They allow the encrypted connection that websockets requires, even though all the websocket traffic
-that Shotgun uses stays local to your machine (from your browser to the server) and is never available
-on the Internet.
+The first time you run the server it will generate the certificate required to run a secure server.
+These certificates are stored local to your machine and are never shared with the public.
+They allow the encrypted connection that websockets requires, which is necessary despite all traffic 
+remaining local (from your browser to the server); Shotgun's websocket traffic is never made available 
+over the Internet.
 
-When the certificates are registered with the system you will see dialogs like the following.  Click
-"Ok" to allow the registration to happen.
+When the certificates are registered with the system you will see dialogs appear like the following.
+Click "Ok" to allow the registration to proceed.
 
 <img src='images/osx_warning_1.jpg' class='drop-shadow'>
 <br/>
@@ -61,21 +61,21 @@ When the certificates are registered with the system you will see dialogs like t
 <br/>
 
 The generated certificates will be stored in **%AppData%\Shotgun\desktop\config\certificates** on Windows,
-**~/Library/Caches/Shotgun/desktop/config/certificates** on OSX, and **~/.shotgun/desktop/config/certificates**
+**~/Library/Caches/Shotgun/desktop/config/certificates** on OS X, and **~/.shotgun/desktop/config/certificates**
 on Linux.
 
 ## Security Setup - Local Shotgun Installs
 
-By default the websocket server is setup to listen to hosted Shotgun sites on port 9000.
-If you run a local Shotgun server, you will need to update the configuration for the server to allow
-connections from your server.
+By default, the websocket server is setup to listen to hosted Shotgun sites on port 9000.
+If you run a local Shotgun server, you will need to update the configuration for the Shotgun server 
+to allow connections from your websocket server.
 
 When running Shotgun Desktop, you will need to setup a ```config.ini``` file that lives with the
 Shotgun binary.  There are detailed instructions for where this file needs to live
 [here](https://support.shotgunsoftware.com/entries/95442748#Advanced%20Installation%20Topics).
 
-Within that file there is a section that can control the functionality of the websocket server.
-A typical configuration looks like this:
+Within that file there is a section that controls the functionality of the websocket server.
+A typical configuration would look like this:
 
 ```ini
 [BrowserIntegration]
@@ -94,7 +94,7 @@ site will attempt to contact.
 ## Troubleshooting
 
 Email support@shotgunsoftware.com with any issues or questions during setup.  If there is a problem
-running the server, please set **debug** to **1** in the **config.ini** file and include the Desktop's log
+running the server, please set **debug** to **1** in the **config.ini** file and include Desktop's log
 file.  The log file can be found in:
 
 **Mac**: ~/Library/Logs/Shotgun/tk-desktop.log<br/>
