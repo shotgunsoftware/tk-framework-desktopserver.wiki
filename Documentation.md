@@ -61,9 +61,9 @@ Click "Ok" to allow the registration to proceed.
 
 The generated certificates will be stored in the following locations:
 
-**OS X**: ~/Library/Caches/Shotgun/desktop/config/certificates
-**Windows**: %AppData%\Shotgun\desktop\config\certificates
-**Linux**: ~/.shotgun/desktop/config/certificates
+**OS X**: ~/Library/Caches/Shotgun/desktop/config/certificates<br/>
+**Windows**: %AppData%\Shotgun\desktop\config\certificates<br/>
+**Linux**: ~/.shotgun/desktop/config/certificates<br/>
 
 ## Security Setup - Local Shotgun Installs
 
