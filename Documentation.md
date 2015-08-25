@@ -39,7 +39,7 @@ found [here](https://github.com/shotgunsoftware/tk-framework-desktopserver/blob/
 
 By default the server will use the operating system default to launch a command (the equivalent of
 xdg-open on linux, open on osx, and run on windows). If you wish to provide your own wrapper for
-launching files you can set the *SHOTGUN_PLUGIN_LAUNCHER* environment variable to point to your
+launching files you can set the **SHOTGUN_PLUGIN_LAUNCHER** environment variable to point to your
 custom wrapper. If that is set, then the wrapper will be called with the path as its only argument.
 
 ## Certificates
@@ -60,8 +60,8 @@ When the certificates are registered with the system you will see dialogs like t
 <img src='images/windows_warning_2.jpg' class='drop-shadow'>
 <br/>
 
-The generated certificates will be stored in *%AppData%\Shotgun\desktop\config\certificates* on Windows,
-*~/Library/Caches/Shotgun/desktop/config/certificates* on OSX, and *~/.shotgun/desktop/config/certificates*
+The generated certificates will be stored in **%AppData%\Shotgun\desktop\config\certificates** on Windows,
+**~/Library/Caches/Shotgun/desktop/config/certificates** on OSX, and **~/.shotgun/desktop/config/certificates**
 on Linux.
 
 ## Security Setup - Local Shotgun Installs
@@ -85,18 +85,18 @@ enabled=1
 whitelist=*.shotgunstudio.com
 ```
 
-To override what servers can connect, update the value of the *whitelist* setting.  If you wish to
-run Desktop without the websocket server, set *enabled* to 0.  If you wish to change the port that
-Shotgun will talk to the websocket server over, then edit the *port* setting, but also email
+To override what servers can connect, update the value of the **whitelist** setting.  If you wish to
+run Desktop without the websocket server, set **enabled** to 0.  If you wish to change the port that
+Shotgun will talk to the websocket server over, then edit the **port** setting, but also email
 support@shotgunsoftware.com and ask us to update the setting in Shotgun to control what port your
 site will attempt to contact.
 
 ## Troubleshooting
 
 Email support@shotgunsoftware.com with any issues or questions during setup.  If there is a problem
-running the server, please set *debug* to *1* in the *config.ini* file and include the Desktop's log
+running the server, please set **debug** to **1** in the **config.ini** file and include the Desktop's log
 file.  The log file can be found in:
 
-*Mac*: ~/Library/Logs/Shotgun/tk-desktop.log
-*Windows*: ~\%APPDATA%\Shotgun\tk-desktop.log
-*Linux*: ~/.shotgun/tk-desktop.log
+**Mac**: ~/Library/Logs/Shotgun/tk-desktop.log<br/>
+**Windows**: ~\%APPDATA%\Shotgun\tk-desktop.log<br/>
+**Linux**: ~/.shotgun/tk-desktop.log<br/>
