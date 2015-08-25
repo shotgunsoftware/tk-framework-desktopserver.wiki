@@ -94,8 +94,10 @@ site will attempt to contact.
 
 Email support@shotgunsoftware.com with any issues or questions during setup.  If there is a problem
 running the server, please set **debug** to **1** in the **config.ini** file and include Desktop's log
-file.  The log file can be found in:
+file.
 
-**Mac**: ~/Library/Logs/Shotgun/tk-desktop.log<br/>
+The log file can be found in the following locations:
+
+**OS X**: ~/Library/Logs/Shotgun/tk-desktop.log<br/>
 **Windows**: ~\%APPDATA%\Shotgun\tk-desktop.log<br/>
 **Linux**: ~/.shotgun/tk-desktop.log<br/>
