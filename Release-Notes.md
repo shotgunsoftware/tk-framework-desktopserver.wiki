@@ -3,6 +3,13 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.0.8
+Fixed a bug where launching DCCs in Windows kept port 9000 alive even tough the Desktop had been closed.
+
+* Details *: 
+
+This issue was caused before file descriptors were inherited by child processes. Setting close_fds when launching an external processes prevents child processes to inherit the file descriptor for the port and to keep the port in use.
+
 # v0.0.7
 Fixed a bug where we weren't waiting for the reactor to completely stop when stopping the server.
 
