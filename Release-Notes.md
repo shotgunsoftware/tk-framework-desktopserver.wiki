@@ -6,7 +6,7 @@ questions about a particular release, don't hesitate to contact our support team
 # v0.0.8
 Fixed a bug where launching DCCs in Windows kept port 9000 alive even tough the Desktop had been closed.
 
-* Details *: 
+* Details: 
 
 This issue was caused before file descriptors were inherited by child processes. Setting close_fds when launching an external processes prevents child processes to inherit the file descriptor for the port and to keep the port in use.
 
