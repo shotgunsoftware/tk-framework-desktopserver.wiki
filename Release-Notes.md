@@ -6,7 +6,7 @@ questions about a particular release, don't hesitate to contact our support team
 # v0.0.9
 Better error handling.
 
-* Details: 
+*Details*: 
 
 - Introduced a new exception type that can be thrown when the server is started, PortBusyError.
 - All exceptions now derive from BrowserIntegrationError, which derives from Exception.
