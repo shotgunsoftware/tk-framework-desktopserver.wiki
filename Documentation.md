@@ -28,6 +28,7 @@ This framework is written so that the functionality it provides can be run stand
 server you would clone this repository and run:
 
 ```bash
+python app/certificates.py
 python app/app.py
 ```
 
