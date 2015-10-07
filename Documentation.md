@@ -60,11 +60,13 @@ Click "Ok" to allow the registration to proceed.
 <img src='images/windows_warning_2.jpg' class='drop-shadow'>
 <br/>
 
-The generated certificates will be stored in the following locations:
+When using the Shotgun Desktop, the generated certificates will be stored in the following locations:
 
 **OS X**: ~/Library/Caches/Shotgun/desktop/config/certificates<br/>
 **Windows**: %AppData%\Shotgun\desktop\config\certificates<br/>
 **Linux**: ~/.shotgun/desktop/config/certificates<br/>
+
+When using the standalone server, the generated certificates will be stored in the `resources/keys` folder by default.
 
 ## Security Setup - Local Shotgun Installs
 
