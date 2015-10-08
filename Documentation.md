@@ -28,12 +28,21 @@ This framework is written so that the functionality it provides can be run stand
 server you would clone this repository and run:
 
 ```bash
+# Generates the certicicates
 python app/certificates.py
+# Runs the standalone server.
 python app/app.py
 ```
 
-More details about how to run this as a service are in the comments of that app.py, which can be
-found [here](https://github.com/shotgunsoftware/tk-framework-desktopserver/blob/master/app/app.py).
+> Note that under Linux you need to generate the certificates BEFORE launching Chrome or the browser won't be able to communicate with the local server.
+
+### Configuring the standalone server
+
+You can store the browser integration settings in a configuration file. This configuration file can be specified using the `--configuration` command line argument or by setting the environment variable `SGTK_BROWSER_INTEGRATION_CONFIG_LOCATION`. More details on how you can configure the local server can be found in our [sample file](https://github.com/shotgunsoftware/tk-framework-desktopserver/blob/master/app/config.ini.example).
+
+### Removing a certificate
+
+If you wish to remove a certificate you have created, you can run the `python certificates.py --remove` command.
 
 ## Launching via a wrapper
 
@@ -97,7 +106,7 @@ site will attempt to contact.
 
 ## Troubleshooting
 
-On Linux the server introduces a dependency on libffi.  If Desktop crashes on startup and you see a message about libffi not found in your logs, then you need to install this package.
+On Linux the server introduces a dependency on libffi.  If Desktop or the standalone server crashes on startup and you see a message about libffi not found in your logs, then you need to install this package.
 
 Email support@shotgunsoftware.com with any issues or questions during setup.  If there is a problem
 running the server, please set **debug** to **1** in the **config.ini** file and include Desktop's log
