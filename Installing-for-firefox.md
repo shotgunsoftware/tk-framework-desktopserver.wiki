@@ -1,4 +1,4 @@
-# Certificate Installation Instructions for Firebox browser
+# Certificate Installation Instructions for Firefox browser
 
 1. Open the Firefox browser.
     * In Windows, from the Tools menu, select Options.
