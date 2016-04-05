@@ -92,17 +92,13 @@ A typical configuration would look like this:
 
 ```ini
 [BrowserIntegration]
-debug=0
+low_level_debug=0
 port=9000
 enabled=1
 whitelist=*.shotgunstudio.com
 ```
 
-To override what servers can connect, update the value of the **whitelist** setting.  If you wish to
-run Desktop without the websocket server, set **enabled** to 0.  If you wish to change the port that
-Shotgun will talk to the websocket server over, then edit the **port** setting, but also email
-support@shotgunsoftware.com and ask us to update the setting in Shotgun to control what port your
-site will attempt to contact.
+Click [here](https://github.com/shotgunsoftware/tk-framework-desktopserver/blob/master/app/config.ini.example) to view the complete list of options for the Desktop Server and a brief description for each option.
 
 ## Troubleshooting
 
