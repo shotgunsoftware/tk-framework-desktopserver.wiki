@@ -11,7 +11,7 @@
 <center>
 <img src='images/keychain_import.png' class='drop-shadow'>
 </center>
-1. Select the certificate file (the *server.crt* file generated in [[Generating a Certificate]]). Make sure the
+1. Select the `.crt` certificate file. Make sure the
 destination is *login*.
 1. Click the **Always Trust** button in the certificate validation window.
 <center>
