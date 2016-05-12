@@ -9,7 +9,7 @@
 <center>
 <img src='images/win_certificates_wiz_1.png' class='drop-shadow'>
 </center>
-1. Browse to the certificate file (the *server.crt* file generated in [[Generating a Certificate]]).
+1. Browse to the `.crt` certificate file.
 <center>
 <img src='images/win_certificates_wiz_2.png' class='drop-shadow'>
 </center>
