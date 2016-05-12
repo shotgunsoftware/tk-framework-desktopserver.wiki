@@ -1,6 +1,6 @@
 # Adding a Windows Certificate
 
-1. From the windows *Certificates* window, click on the **Trusted Root Certification Authorities** tab
+1. From the windows *Certificates* window, click on the **Trusted Root Certification Authorities** tab. 
 <center>
 <img src='images/win_certificates_tab.png' class='drop-shadow'>
 </center>
