@@ -11,6 +11,6 @@
 <img src='images/chrome_certificates_linux.png' class='drop-shadow'>
 </center>
 1. Click on the **Import** button.
-1. Select the certificate file (the *server.crt* file generated in [[Generating a Certificate]]).
+1. Select the `.crt` certificate file.
 
 
