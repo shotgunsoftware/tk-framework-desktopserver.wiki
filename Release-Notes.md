@@ -3,6 +3,9 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.0.19
+Creates the certificate registry for a Linux user account that doesn't have one.
+
 # v0.0.16
 OSX 10.7 is now supported.
 
