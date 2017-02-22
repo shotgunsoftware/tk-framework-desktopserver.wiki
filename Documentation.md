@@ -62,13 +62,13 @@ over the Internet.
 When the certificates are registered with the system you will see dialogs appear like the following.
 Click "Ok" to allow the registration to proceed.
 
-<center><img src='images/osx_warning_1.jpg' class='drop-shadow'>
+<center><img src='images/osx_warning_1.jpg' class='drop-shadow'></center>
 <br/>
-<img src='images/windows_warning_1.jpg' class='drop-shadow'>
+<center><img src='images/windows_warning_1.jpg' class='drop-shadow'></center>
 <br/>
-<img src='images/windows_warning_2.jpg' class='drop-shadow'>
+<center><img src='images/windows_warning_2.jpg' class='drop-shadow'></center>
 <br/>
-</center>
+
 
 When using the Shotgun Desktop, the generated certificates will be stored in the following locations:
 
