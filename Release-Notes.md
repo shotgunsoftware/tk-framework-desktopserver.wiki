@@ -8,7 +8,7 @@ Adds support for descriptor-based pipeline configurations.
 
 *Details:*
 
-This update brings a couple of new features to the browser integration. It also has been refactored so it can be used as an actual framework in a pipeline configuration and used to launch the browser integration in a clean manner.
+This update brings a couple of new features to the browser integration. It also has been refactored so it can be used as an actual framework in a pipeline configuration and to launch the browser integration.
 
 Speed enhancements to the browser integration
 ---------------------------------------------
