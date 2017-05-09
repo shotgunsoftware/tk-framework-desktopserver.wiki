@@ -3,6 +3,23 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.0.0
+Adds support for descriptor-based pipeline configurations.
+
+*Details:*
+
+This update brings a couple of new features to the browser integration. It also has been refactored so it can be used as an actual framework in a pipeline configuration and used to launch the browser integration in a clean manner.
+
+Speed enhancements to the browser integration
+---------------------------------------------
+The browser integration is now much more efficient at generating and invalidating caches of actions that are accessible from the web-browser
+
+Adds support for descriptor-based pipeline configurations
+---------------------------------------------------------
+Pipeline configurations using the new `descriptor` and `plugin_ids` fields are now supported by the browser integration.
+
+as well as introduce support for a new pipeline configuration type. I
+
 # v0.0.20
 This release fixes a certificate issue with Chrome 58+ on all platforms.
 
