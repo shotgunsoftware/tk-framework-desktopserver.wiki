@@ -12,15 +12,12 @@ Adds support for descriptor-based pipeline configurations.
 
 This update brings a couple of new features to the browser integration. It also has been refactored so it can be used as an actual framework in a pipeline configuration and to launch the browser integration.
 
-Speed enhancements to the browser integration
----------------------------------------------
+### Speed enhancements to the browser integration
+
 The browser integration is now much more efficient at generating and invalidating caches of actions that are accessible from the web-browser
 
-Adds support for descriptor-based pipeline configurations
----------------------------------------------------------
+### Adds support for descriptor-based pipeline configurations
 Pipeline configurations using the new `descriptor` and `plugin_ids` fields are now supported by the browser integration.
-
-
 
 # v0.0.20
 This release fixes a certificate issue with Chrome 58+ on all platforms.
