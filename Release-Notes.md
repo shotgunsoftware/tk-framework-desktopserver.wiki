@@ -3,6 +3,15 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.0.1
+**2017-May-10**
+
+Adds entity type whitelisting to the v2 websocket server protocol.
+
+*Details:*
+
+When action menu items are requested by the Shotgun web app, the type of entity that the menu is attached to is passed down as part of the payload by the client. Given that many different entity types exist in Shotgun, a method of filtering out those entity types that do not receive Toolkit actions is required. That whitelist of entity types is built from a constant set of entity types that are always supported, but those entity types that the PublishedFile entity is allowed to link to in the current Project.
+
 # v1.0.0
 Adds support for descriptor-based pipeline configurations.
 
