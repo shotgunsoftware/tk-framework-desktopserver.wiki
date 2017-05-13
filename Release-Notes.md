@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.0.3
+**2017-May-12**
+
+Fixes a browser-integration bug where entity types with no existing entities were handled ungracefully.
+
 # v1.0.2
 **2017-May-11**
 
