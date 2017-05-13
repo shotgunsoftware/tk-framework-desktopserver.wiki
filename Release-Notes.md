@@ -3,6 +3,15 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.0.4
+**2017-May-12**
+
+Continuation of the fix provided in v1.0.3 of the framework.
+
+*Details:*
+
+When an entity page is loaded and no entities of that type exist, we alert the action menu that pre-caching isn't possible. If the user then creates an entity, actions will be re-queried when the action menu is shown.
+
 # v1.0.3
 **2017-May-12**
 
