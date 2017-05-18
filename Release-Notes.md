@@ -3,49 +3,9 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
-# v1.0.6
-**2017-May-15**
+# v1.0.7
+**2017-May-18**
 
-Fix for v2 websockets protocol in regards to local file opening from the web app.
-
-# v1.0.5
-**2017-May-12**
-
-[minor] Adds a missing constant.
-
-# v1.0.4
-**2017-May-12**
-
-Continuation of the fix provided in v1.0.3 of the framework.
-
-*Details:*
-
-When an entity page is loaded and no entities of that type exist, we alert the action menu that pre-caching isn't possible. If the user then creates an entity, actions will be re-queried when the action menu is shown.
-
-# v1.0.3
-**2017-May-12**
-
-Fixes a browser-integration bug where entity types with no existing entities were handled ungracefully.
-
-# v1.0.2
-**2017-May-11**
-
-Fixes a bug when spawning an execute_command RPC method on Windows.
-
-*Details:*
-
-The issue revolved around spawning a blocking subprocess on Windows. The process would seemingly be killed prematurely, not allowing the process to finish its work.
-
-# v1.0.1
-**2017-May-10**
-
-Adds entity type whitelisting to the v2 websocket server protocol.
-
-*Details:*
-
-When action menu items are requested by the Shotgun web app, the type of entity that the menu is attached to is passed down as part of the payload by the client. Given that many different entity types exist in Shotgun, a method of filtering out those entity types that do not receive Toolkit actions is required. That whitelist of entity types is built from a constant set of entity types that are always supported, but those entity types that the PublishedFile entity is allowed to link to in the current Project.
-
-# v1.0.0
 Adds support for descriptor-based pipeline configurations.
 
 *Details:*
