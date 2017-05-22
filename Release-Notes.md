@@ -3,6 +3,15 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.0.8
+**2017-May-22**
+
+Adds support for v0.16 and v0.17 tk-core.
+
+*Details:*
+
+Core versions older than 0.18 are now supported. In addition, the browser_integration hook now lives in the desktopserver framework rather than in tk-core. Lastly, when an engine command is executed and the output from that command is passed back to the client, filtering takes places that removes non-SGTK logging output.
+
 # v1.0.7
 **2017-May-18**
 
