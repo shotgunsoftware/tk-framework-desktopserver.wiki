@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.0.12
+**2017-May-25**
+
+More fixes for 0.16.x cores. Better handling of non-ascii characters in Project names.
+
 # v1.0.11
 **2017-May-24**
 
