@@ -3,37 +3,8 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
-# v1.0.12
-**2017-May-25**
-
-More fixes for 0.16.x cores. Better handling of non-ascii characters in Project names.
-
-# v1.0.11
-**2017-May-24**
-
-Fixes a backwards-compatibility issue when running in a 0.16.x tk-core.
-
-# v1.0.10
-**2017-May-23**
-
-QA fixes for backwards compatibility with pre-0.18 tk-core, and better handling of multiple-entity payloads from the Shotgun web app.
-
-# v1.0.9
-**2017-May-22**
-
-Corrects a global variable bug in v1.0.8, and caches all bundles when bootstrapping the Shotgun engine.
-
-# v1.0.8
-**2017-May-22**
-
-Adds support for v0.16 and v0.17 tk-core.
-
-*Details:*
-
-Core versions older than 0.18 are now supported. In addition, the browser_integration hook now lives in the desktopserver framework rather than in tk-core. Lastly, when an engine command is executed and the output from that command is passed back to the client, filtering takes places that removes non-SGTK logging output.
-
-# v1.0.7
-**2017-May-18**
+# v1.0.13
+**2017-May-29**
 
 Adds support for descriptor-based pipeline configurations.
 
@@ -48,6 +19,7 @@ This update brings a couple of new features to the browser integration. It also 
 The browser integration is now much more efficient at generating and invalidating caches of actions that are accessible from the web-browser
 
 ### Adds support for descriptor-based pipeline configurations
+
 Pipeline configurations using the new `descriptor` and `plugin_ids` fields are now supported by the browser integration.
 
 # v0.0.20
