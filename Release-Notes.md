@@ -3,6 +3,15 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.0.14
+**2017-May-31**
+
+Corrects an issue related to the TANK_CURRENT_PC environment variable and how it's set prior to engine command execution via websockets v2 web app integration.
+
+*Details:*
+
+When launching a DCC from the Shotgun web app, the v2 websockets integration would execute the engine command with the TANK_CURRENT_PC environment variable set to Shotgun Desktop's site configuration path. This caused issues after DCC launch due to the mismatch between that path in the environment, and the config path associated with the running engine.
+
 # v1.0.13
 **2017-May-29**
 
