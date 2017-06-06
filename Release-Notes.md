@@ -6,7 +6,7 @@ questions about a particular release, don't hesitate to contact our support team
 # v1.0.16
 **2017-Jun-05**
 
-Implements a legacy workaround code path that allows classic-style configurations to make use of the v1 websockets API's approach to getting and executing engine commands.
+Implements a legacy workaround code path that allows classic-style configurations to make use of the v1 websockets API's approach to getting and executing engine commands via the v2 API.
 
 # v1.0.15
 **2017-May-31**
