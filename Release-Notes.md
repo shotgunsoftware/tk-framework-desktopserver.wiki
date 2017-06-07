@@ -3,6 +3,15 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.1.0
+**2017-Jun-07**
+
+Fixes a pair of issues with Chrome 59+ on macOS and 32-bit versions of the Shotgun Desktop on Windows.
+
+*Details:*
+
+Google has released a newer version of Chrome which breaks the browser integration on macOS. We've since fixed the certificate generation.
+
 # v1.0.17
 **2017-Jun-06**
 
