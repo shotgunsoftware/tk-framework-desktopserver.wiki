@@ -15,7 +15,7 @@ Fixes a pair of issues with Chrome 59+ on macOS and 32-bit versions of the Shotg
 
 *Details:*
 
-Google has released a newer version of Chrome which breaks the browser integration on macOS. We've since fixed the certificate generation.
+Google has released a newer version of Chrome which breaks the browser integration on macOS. To fix the issue the certificates need to be regenerated. You can regenerate the certificates from within the Shotgun Desktop's user menu.
 
 # v1.0.17
 **2017-Jun-06**
