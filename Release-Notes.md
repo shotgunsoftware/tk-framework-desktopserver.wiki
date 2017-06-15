@@ -3,6 +3,14 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.1.3
+**2017-Jun-15**
+
+Addresses a number of regressions associated with the v2 API release.
+
+*Details:*
+This contains a raft of fixes for various issues raised by clients after the v1.0.0 release of Shotgun's Integrations related to browser integration with SGTK. This includes speed concerns when actions are requested from the server, issues with Task entities receiving a list of menu actions from their parent entity type (Asset or Shot, typically), and various edge cases that have shown themselves to have been improperly handled previously.
+
 # v1.1.2
 **2017-Jun-07**
 
