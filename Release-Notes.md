@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.1.5
+**2017-Jun-19**
+
+Fixes cache invalidation issues and properly replies to the client if an unhandled exception is raised when getting Toolkit menu actions.
+
 # v1.1.4
 **2017-Jun-16**
 
