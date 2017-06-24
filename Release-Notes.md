@@ -4,6 +4,7 @@ bugs we have fixed, features we have added and things that may have changed. If 
 questions about a particular release, don't hesitate to contact our support team!
 
 # v1.1.10
+**2017-Jun-23**
 
 Simplifies cache invalidation, which also brings with it some speed.
 
