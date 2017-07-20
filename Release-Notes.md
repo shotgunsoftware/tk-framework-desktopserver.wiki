@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.1.12
+**2017-Jul-20**
+
+Adds a test suite. Small bug fix for immutable configs making use of shotgun_xxx.yml environments.
+
 # v1.1.11
 **2017-Jul-17**
 
