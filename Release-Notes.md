@@ -5,6 +5,7 @@ questions about a particular release, don't hesitate to contact our support team
 
 # v1.1.14
 **2017-Jul-21**
+
 Fixes a regression that was introduced with the latest version of the Toolkit core with installed configurations.
 
 # v1.1.13
