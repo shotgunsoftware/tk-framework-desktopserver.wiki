@@ -4,7 +4,7 @@ bugs we have fixed, features we have added and things that may have changed. If 
 questions about a particular release, don't hesitate to contact our support team!
 
 # v1.2.0
-**2017-Jul-21**
+**2017-Sep-1**
 
 Deprecates the need for a self-signed certificate to establish a connection between the browser and the websocket server.
 
