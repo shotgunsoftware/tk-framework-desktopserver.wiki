@@ -3,6 +3,15 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.2.0
+**2017-Jul-21**
+
+Deprecates the need for a self-signed certificate to establish a connection between the browser and the websocket server.
+
+*Details:*
+
+The server will now ask Shotgun for a copy of the private and public certificates to use to establish a connection between the browser and the desktop server. An extra layer of encryption is added between the two to avoid a man in the middle attack.
+
 # v1.1.15
 **2017-Jul-21**
 
