@@ -22,23 +22,11 @@ This framework is bundled with Shotgun Desktop, which can be downloaded [here](h
 When Shotgun Desktop is run it will automatically start up the websocket server.  If you 
 are already running Shotgun Desktop then your setup process is complete.
 
-### Standalone Server
 
-This framework is written so that the functionality it provides can be run standalone.  To run the
-server you would clone this repository and run:
 
-```bash
-# Generates the certicicates
-python app/certificates.py
-# Runs the standalone server.
-python app/app.py
-```
+### Configuring the server
 
-> Note that under Linux you need to generate the certificates BEFORE launching Chrome or the browser won't be able to communicate with the local server.
-
-### Configuring the standalone server
-
-You can store the browser integration settings in a configuration file. This configuration file can be specified using the `--configuration` command line argument or by setting the environment variable `SGTK_BROWSER_INTEGRATION_CONFIG_LOCATION`. More details on how you can configure the local server can be found in our [sample file](https://github.com/shotgunsoftware/tk-framework-desktopserver/blob/master/app/config.ini.example).
+You can store the browser integration settings in a configuration file. This configuration file can be specified by setting the environment variable `SGTK_BROWSER_INTEGRATION_CONFIG_LOCATION`. More details on how you can configure the local server can be found in our [sample file](https://github.com/shotgunsoftware/tk-framework-desktopserver/blob/master/app/config.ini.example).
 
 ### Removing a certificate
 
