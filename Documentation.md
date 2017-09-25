@@ -14,8 +14,6 @@ For these Shotgun features to work, some supported desktop integration must be r
 Shotgun can integrate with your desktop.  The Websocket Server section covers the functionality that
 this framework provides.
 
-There are two ways to run this server: bundled with Shotgun Desktop or standalone.
-
 ### Shotgun Desktop
 
 This framework is bundled with Shotgun Desktop, which can be downloaded [here](https://support.shotgunsoftware.com/entries/95442748#Downloading%20Shotgun%20Desktop).
@@ -64,8 +62,6 @@ When using the Shotgun Desktop, the generated certificates will be stored in the
 **Windows**: %AppData%\Shotgun\desktop\config\certificates<br/>
 **Linux**: ~/.shotgun/desktop/config/certificates<br/>
 
-When using the standalone server, the generated certificates will be stored in the `resources/keys` folder by default.
-
 ## Security Setup - Local Shotgun Installs
 
 By default, the websocket server is setup to listen to hosted Shotgun sites on port 9000.
@@ -91,7 +87,7 @@ Click [here](https://github.com/shotgunsoftware/tk-framework-desktopserver/blob/
 
 ## Troubleshooting
 
-On Linux the server introduces a dependency on libffi.  If Desktop or the standalone server crashes on startup and you see a message about libffi not found in your logs, then you need to install this package.
+On Linux the server introduces a dependency on libffi.  If Desktop crashes on startup and you see a message about libffi not found in your logs, then you need to install this package.
 
 Email support@shotgunsoftware.com with any issues or questions during setup.  If there is a problem
 running the server, please set **debug** to **1** in the **config.ini** file and include Desktop's log
