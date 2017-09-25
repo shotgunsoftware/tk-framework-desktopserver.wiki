@@ -3,6 +3,15 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.2.2
+**2017-Sep-25**
+
+Defaults to bootstrap for getting actions.
+
+*Details:*
+
+The "legacy workaround" is still in place, but is now behind a env variable wall (SHOTGUN_ENABLE_LEGACY_BROWSER_INTEGRATION_WORKAROUND). This commit also resolves an issue with Python 2.6 compatibility related to logging from the command execution subprocess.
+
 # v1.2.1
 **2017-Sep-22**
 
