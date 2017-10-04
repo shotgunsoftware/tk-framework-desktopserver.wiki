@@ -3,6 +3,16 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.2.3
+**2017-Oct-04**
+
+Security-related updates.
+
+*Details:*
+
+- When an unhandled exception bubbles up, we do not reply to the web app with the full exception stack. Instead, we reply with a general error message and log the full exception. If debug logging is turned on, we do reply with the full exception.
+- String data has html tags escaped prior to replying over wss.
+
 # v1.2.2
 **2017-Sep-25**
 
