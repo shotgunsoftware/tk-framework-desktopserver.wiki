@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.2.4
+**2017-Oct-11**
+
+Bug fix for a sanity check when looking up a config root path.
+
 # v1.2.3
 **2017-Oct-04**
 
