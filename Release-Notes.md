@@ -3,6 +3,15 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.3.0
+**2017-Nov-03**
+
+Implements asynchronous cache validation and recaching and fixes a sys.path bug.
+
+*Details:*
+
+Cache validation and recaching now occurs asynchronously. This introduces a potential to return an old set of menu actions to the caller, but only for as long as the caching subprocess takes to run. This is an intentional regression in favor of performance. The only time we now block when caching is when there's a complete cache miss and we have no actions to return immediately. A sys.path bug is also addressed, which ensures that the correct tk-core/sgtk is imported in the caching and execution subprocesses.
+
 # v1.2.5
 **2017-Oct-23**
 
