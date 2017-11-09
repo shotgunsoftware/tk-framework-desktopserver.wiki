@@ -3,6 +3,15 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.3.1
+**2017-Nov-08**
+
+Fixes a bug when a config does not have a root path on local storage.
+
+*Details:*
+
+This issue is raised when dealing with uploaded configs that might not yet have been downloaded to local storage. Rather than an unhandled exception being raised, we now log and continue gracefully.
+
 # v1.3.0
 **2017-Nov-03**
 
