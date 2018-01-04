@@ -83,7 +83,6 @@ enabled=1
 whitelist=*.shotgunstudio.com
 ```
 
-Click [here](https://github.com/shotgunsoftware/tk-framework-desktopserver/blob/master/app/config.ini.example) to view the complete list of options for the Desktop Server and a brief description for each option.
 
 ## Troubleshooting
 
