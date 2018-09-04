@@ -3,6 +3,13 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.3.4
+**2018-Sep-4**
+
+Security issues were disclosed for libraries `cryptodome` and `cryptography`. The framework has been updated to use fixed versions of those two modules.
+
+You can read more about those [here](https://github.com/Legrandin/pycryptodome/issues/198) and [here](http://www.security-database.com/detail.php?alert=CVE-2018-10903).
+
 # v1.3.3
 **2018-Mar-12**
 
