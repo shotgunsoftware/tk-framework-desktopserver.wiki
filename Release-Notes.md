@@ -6,7 +6,7 @@ questions about a particular release, don't hesitate to contact our support team
 # v1.3.4
 **2018-Sep-4**
 
-Updated certain third-party librairies used by the framework.
+Updated some third-party librairies used by the framework.
 
 # v1.3.3
 **2018-Mar-12**
