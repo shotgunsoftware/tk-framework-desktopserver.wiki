@@ -3,15 +3,17 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
-# v1.3.6
+# v1.3.7
 **2018-Oct-29**
 
-Updated some third-party librairies used by the framework.
+Updates some third-party libraries and fixes a pair of issues around project filtering with the Software entity.
 
-# v1.3.5
-**2018-Oct-11**
+*Details:*
 
-Better logging around local file link open requests.
+The two most notable fixes for project filtering are:
+- fixes the project filtering of software with no engines associated
+- fixes the project filtering when two software with the same engine use different project restrictions
+This release works in conjunction with the `v.0.10.2` release of `tk-multi-launchapp`. This other release is required for these fixes to work.
 
 # v1.3.4
 **2018-Sep-4**
