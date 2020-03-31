@@ -3,6 +3,14 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.3.10
+
+Fixes a crash when launching a project using Python 3 in Shotgun Desktop.
+
+*Details:*
+
+Note that while this framework does not crash the project anymore when launching it with Python 3, the browser integration is currently not compatible with it. Any attempt to launch a command from the browser will result in a stack trace in the browser and/or the Shotgun Desktop's console.
+
 # v1.3.9
 **2020-Jan-08**
 
