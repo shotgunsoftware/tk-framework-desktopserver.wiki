@@ -4,6 +4,7 @@ bugs we have fixed, features we have added and things that may have changed. If 
 questions about a particular release, don't hesitate to contact our support team!
 
 # v1.3.11
+**2020-Apr-07**
 
 Updates server backend.
 
