@@ -3,6 +3,21 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.4.0
+**2020-Jul-14**
+
+Adds Python 3 compatibility and fixes some related bugs.
+
+*Details:*
+
+- Made the server python3 compatible
+- Fixed an issue with the custom FileDialog and PySide2
+- Added Azure automation
+- Added an integration test
+- Moved the database actions from the cache_commands script to api_v2 and renamed cache_commands to get_commands
+- Reduced the amount of time api_v2 keeps a DB connection open to avoid race conditions on the DB lock
+- Added logging of any errors from the execute_command method so it can be properly reported in the webapp popup
+
 # v1.3.11
 **2020-Apr-07**
 
