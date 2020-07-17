@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.4.2
+**2020-Jul-17**
+
+Fixes a bug where trying to cache actions for an unsupported entity creates null values in the database instead of skipping it. 
+
 # v1.4.1
 **2020-Jul-16**
 
