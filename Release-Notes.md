@@ -3,6 +3,15 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.4.3
+**2020-Aug-07**
+
+Removed the addition of the sgtk path to PYTHONPATH before calling execute_command and get_commands scripts. 
+
+*Details:*
+
+Solves a problem where launching Maya from desktop was leading to the incorrect sgtk path being set in PYTHONPATH causing issues with core-hook path resolution. 
+
 # v1.4.2
 **2020-Jul-17**
 
