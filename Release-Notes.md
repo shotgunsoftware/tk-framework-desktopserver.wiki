@@ -5,6 +5,7 @@ questions about a particular release, don't hesitate to contact our support team
 
 # v1.4.4
 **2020-Sep-02**
+
 Fixed a Python 3 issue where the browser integration could not generate a self-signed certificate.
 
 # v1.4.3
