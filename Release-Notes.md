@@ -3,6 +3,10 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.4.4
+**2020-Sep-02**
+Fixed a Python 3 issue where the browser integration could not generate a self-signed certificate.
+
 # v1.4.3
 **2020-Aug-07**
 
