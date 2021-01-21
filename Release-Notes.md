@@ -3,6 +3,15 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.4.6
+**2021-Jan-21**
+
+Fixes an infinite loop bug when caching actions.
+
+*Details:*
+
+If the `tk-shotgun` engine was configured to have no apps, or the result of caching the actions for `tk-shotgun` on a given environment resulted in no actions being generated, it would continuously try to re-cache the actions. This fixes that issue.
+
 # v1.4.5
 **2020-Dec-8**
 
