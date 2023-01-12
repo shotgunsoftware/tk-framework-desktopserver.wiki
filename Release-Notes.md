@@ -3,6 +3,13 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.6.0
+**2023-Jan-12**
+
+Updates some third-party libraries, dropping support for python 2.7
+
+**Note:** Since this version this framework will not work anymore with Python 2.
+
 # v1.5.3
 **2022-Apr-12**
 
