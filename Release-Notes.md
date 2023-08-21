@@ -11,8 +11,6 @@ questions about a particular release, don't hesitate to contact our support team
 - Updates Certifi to 2023.7.22.
 - Replace cgi module with the html module to support the escape method. 
 
-…e method
-
 # v1.6.1
 **2023-May-26**
 
