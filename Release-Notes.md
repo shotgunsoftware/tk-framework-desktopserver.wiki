@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.6.3
+**2023-Aug-30**
+
+- Fixes CVE-2022-40897 regarding setuptools module
+
 # v1.6.2
 **2023-Aug-21**
 
