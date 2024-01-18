@@ -19,7 +19,7 @@ questions about a particular release, don't hesitate to contact our support team
 # v1.6.1
 **2023-May-26**
 
-Updates Cryptography.
+Updates Cryptography to 39.0.1.
 
 # v1.6.0
 **2023-Jan-12**
