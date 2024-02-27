@@ -3,6 +3,13 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.6.5
+**2024-Feb-27**
+
+- Upgrade Cryptography to 42.0.4
+- Add binary requirements for Python 3.10
+- Combined multiple macOS architectures for zope and CFFI binaries
+
 # v1.6.4
 **2024-Jan-22**
 
