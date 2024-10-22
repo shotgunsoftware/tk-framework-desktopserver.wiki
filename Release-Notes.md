@@ -3,6 +3,15 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.7.4
+**2024-Oct-22**
+
+- Updates cryptography to 43.0.1
+- Updates pyOpenSSL to 24.2.1 (required for cryptography)
+- Fixes CVE-2024-6119
+- Fixes CVE-2024-4603
+- Fixes CVE-2024-2511
+
 # v1.7.3
 **2024-Sep-9**
 
