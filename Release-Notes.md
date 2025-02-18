@@ -3,11 +3,12 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
-# v2.0.0
+# v1.8.0
 **2025-Feb-06**
 
 - Formalize the end of CentOS support.
 - Remove Python2-specific syntax.
+- This version was tagged before as v2.0.0 by mistake.
 
 # v1.7.6
 **2024-Dec-10**
