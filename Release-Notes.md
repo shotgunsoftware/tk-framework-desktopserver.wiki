@@ -3,6 +3,12 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.8.1
+**2025-Feb-19**
+
+- Certifi package updated to 2024.12.14 for each python version
+- Update old PySide (1) syntax for method `setResolveSymlinks`. This causes a bug when clicking on browse file for File/Link fields on FPTR web.
+
 # v1.8.0
 **2025-Feb-06**
 
