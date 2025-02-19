@@ -7,6 +7,7 @@ questions about a particular release, don't hesitate to contact our support team
 **2025-Feb-19**
 
 - Fix Apple Silicon binaries that were not included in the previous release.
+- Update pre-commit black hook to 25.1.0
 
 # v1.8.1
 **2025-Feb-19**
